@@ -3,6 +3,8 @@
 AI-Powered Financial Document Analysis for Executive Decision Making
 
 GenAI Boardroom Analyst transforms complex financial documents into actionable executive briefings. Using the power of artificial intelligence, this tool processes earnings call transcripts, analyst reports, and corporate filings to generate comprehensive strategic insights, risk assessments, and opportunity identification — tailored for C-suite executives.
+<img width="1028" height="816" alt="gen ai ss" src="https://github.com/user-attachments/assets/57b55554-4a54-4f34-beb4-296113248b09" />
+
 
 🚀 **Features**
 
@@ -59,7 +61,8 @@ OpenAI API Key (Get one here
 
 🔧 **Installation**
 # Clone the repository
-git clone https://github.com/yourusername/genai-boardroom-analyst.git
+git clone (https://github.com/Rachit-sahu/GenAI-Boardroom-Analyst-/tree/main)
+
 cd genai-boardroom-analyst
 
 # Install dependencies
